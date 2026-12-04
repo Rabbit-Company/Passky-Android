@@ -1,5 +1,10 @@
 # Passky: The Ultimate Open-Source Password Manager
 
+> [!WARNING]
+> **This project is deprecated and archived.** The Passky Android app is now part of [Passky Client](https://github.com/Rabbit-Company/Passky-Client), one app for Windows, macOS, Linux, Android, Chrome, Firefox and the web. This repository gets no more updates or fixes.
+>
+> Get Passky 10 from [passky.org/download](https://passky.org/download). It signs in to your existing account with the same username and master password. It then offers to upgrade your account security, and after that apps older than version 10 can no longer sign in, so update all your devices first.
+
 ### [Download from Rabbit Store](https://rabbitstore.org/?app=com.rabbit-company.passky)
 
 ## Passky Clients
